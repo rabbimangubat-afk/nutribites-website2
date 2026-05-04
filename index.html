@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NutriBites Cookies</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff7ef;
+  color: #3b2f2f;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+nav h1 {
+  color: #a05a2c;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #3b2f2f;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #a05a2c;
+}
+
+/* SECTIONS */
+section {
+  padding: 90px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* HOME */
+.home {
+  text-align: center;
+  padding-top: 130px;
+}
+
+.home h2 {
+  font-size: 34px;
+  color: #a05a2c;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  background: #a05a2c;
+  color: white;
+  border-radius: 20px;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* PRODUCT GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* CONTACT */
+input, textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>NutriBites</h1>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#purpose">Purpose</a>
+    <a href="#impact">Impact</a>
+    <a href="#products">Products</a>
+    <a href="#order">Order</a>
+    <a href="#faq">FAQs</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home">
+  <h2>NutriBites Cookies</h2>
+  <p>Healthy cookies for a better future of children</p>
+  <br>
+  <p>
+    Malnutrition affects many children worldwide. WHO and UNICEF report that millions still lack proper nutrition.
+  </p>
+</section>
+
+<!-- PURPOSE -->
+<section id="purpose">
+  <h2>Purpose</h2>
+  <div class="card">
+    This website promotes NutriBites Cookies as a sustainable solution to child malnutrition through healthy, affordable snacks.
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <h2>Community Impact</h2>
+  <div class="card">
+    We aim to partner with LGUs, schools, and communities to help reduce child malnutrition through consistent nutrition support.
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <h2>Choose Your Cookies</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>🌾 Oat Power Cookie</h3>
+      <p>Oats, banana, honey, whole wheat flour</p>
+    </div>
+
+    <div class="card">
+      <h3>🍫 Cocoa Energy</h3>
+      <p>Oats, cocoa, banana, milk</p>
+    </div>
+
+    <div class="card">
+      <h3>🍌 Banana Boost</h3>
+      <p>Banana, oats, eggs, flour</p>
+    </div>
+
+    <div class="card">
+      <h3>🥕 Veggie Cookie</h3>
+      <p>Carrots, oats, milk, eggs</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ORDER -->
+<section id="order">
+  <h2>How to Order</h2>
+
+  <div class="card">
+    1. Choose your cookies<br>
+    2. Contact us via phone or email<br>
+    3. Confirm order<br>
+    4. Delivery or pickup
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <h2>FAQs</h2>
+
+  <div class="card">
+    <b>What is NutriBites?</b><br>
+    A social enterprise providing healthy cookies for children.
+  </div>
+
+  <div class="card">
+    <b>Who benefits?</b><br>
+    Children, schools, and communities.
+  </div>
+
+  <div class="card">
+    <b>Is it healthy?</b><br>
+    Yes, made with natural ingredients and low sugar.
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+
+  <div class="card">
+    📞 09947796248<br>
+    📧 rabbimangubat@gmail.com<br>
+    📍 Naga City, Philippines
+  </div>
+
+  <input type="text" placeholder="Name">
+  <input type="email" placeholder="Email">
+  <textarea placeholder="Message"></textarea>
+</section>
+
+</body>
+</html>
